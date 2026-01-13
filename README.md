@@ -6,7 +6,11 @@ Package to segmented room in a map (.yaml)
 
 ```
 git clone https://github.com/agouguet/segmentation-map.git
+```
+```
 cd segmentation-map
+```
+```
 pip install .
 ```
 
@@ -14,6 +18,8 @@ pip install .
 
 ```
 cd segmentation-map
+```
+```
 python3 src/seg_map/main.py
 ```
 
